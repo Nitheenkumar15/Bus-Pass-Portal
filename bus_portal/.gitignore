@@ -1,0 +1,37 @@
+# Dependencies
+/vendor/
+/node_modules/
+composer.phar
+
+# Uploaded Files
+/uploads/*
+!/uploads/index.php
+!/uploads/.gitkeep
+
+# Operating System Files
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Logs & Temp files
+*.log
+error_log
+php_errors.log
+*.tmp
+*.bak
+*~
+
+# Sensitive Configuration & Credentials
+/db_connect.php
+/includes/db_connect.php
+/includes/config.php
+.env
+.env.*
+phpunit.xml
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
